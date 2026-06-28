@@ -1,0 +1,21 @@
+#root {
+    background-color: #CBCBC4;
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+}
+
+#landingPageHeader {
+    background-color: #52595b;
+    padding-top: 20px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+#headerText {
+    color: #CBCBC4;
+    padding-bottom: 20px;
+}
+
+#shoppingImg {
+    border-radius: 10px;
+}
